@@ -1,0 +1,7 @@
+rag_env/
+.venv/
+__pycache__/
+*.pyc
+db/
+.env
+vector_store/
